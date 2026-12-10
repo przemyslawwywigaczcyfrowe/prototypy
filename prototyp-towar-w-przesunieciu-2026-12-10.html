@@ -12657,7 +12657,7 @@ window.SCENARIUSZ = "uzywany";
       ikona.classList.add('shops-list-availability__icon--tomorrow');
       $('i', ikona).className = 'fa-solid fa-clock';
       var tekst = $('.modal-shops-availability__text', r);
-      tekst.innerHTML = 'Będzie w salonie od jutra ' + $('span', tekst).outerHTML;
+      tekst.innerHTML = 'Będzie w salonie jutro ' + $('span', tekst).outerHTML;
     });
   }
 
@@ -12681,7 +12681,7 @@ window.SCENARIUSZ = "uzywany";
       $('i', ikona).className = 'fa-solid fa-clock';
       // Podpowiedź sklepu (.tooltip-wrapper i .tooltip--top, czysty CSS) zamiast natywnego title.
       // Czytnik ekranu dostaje ten sam tekst z aria-label.
-      var tekst = 'Będzie w salonie od jutra';
+      var tekst = 'Będzie w salonie jutro';
       var dalej = 'Zamów teraz i odbierz w tym salonie';
       x.removeAttribute('title');
       x.setAttribute('aria-label', x.textContent.trim() + ': ' + tekst + '. ' + dalej + '.');
